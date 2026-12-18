@@ -1,19 +1,54 @@
-## 🩷 Olá, meu nome é Karina Lima!
----
-## 🌟 Sobre mim
+# Hi! I'm Karina Lima!
+
+Computer Engineering student at the Federal University of Pernambuco (UFPE), Brazil.
+
+## About Me
+
+- Currently in my 7th semester of Computer Engineering.
+- Interested in Software Engineering, Full Stack Development, and Systems Architecture.
+- Hands-on experience developing web applications and REST APIs.
+- Member of the Software Engineering Academic League (SEAL – UFPE), working in the Software Architecture area.
+- Constantly seeking to improve my technical skills and build practical software solutions.
+
+## Technologies & Tools
+
+**Programming Languages:** JavaScript, TypeScript, Python, C, C++, SQL.
+
+**Development:** React, Node.js, FastAPI, HTML, CSS.
 
 
-<ul align="left">
-  <li>🎓 Sou estudante de Engenharia da Computação no CIn - UFPE</li>
-  <li>💻 Sou apaixonada por tecnologia, principalmente na área de desenvolvimento web</li>
-  <li>🔧 Compartilho projetos pessoais e estudos</li>
-</ul>
+## Featured Projects
 
----
+### V-Commerce Customer 360 CRM
 
----
+Full Stack application for managing customers, orders, products, and customer support.
 
-## 🚀 Tecnologias que uso
+- Developed user interfaces using React and TypeScript.
+- Implemented REST APIs with Python and FastAPI.
+- Integrated the application with an SQLite database.
+- Built features for data retrieval, filtering, dashboards, and data export.
+- Integrated a conversational AI agent using Text-to-SQL.
+- Developed a data processing pipeline with PySpark on Databricks.
+
+
+### CIntonia
+
+Web application for music registration, management, and evaluation.
+
+- Full Stack development using React and Node.js.
+- MongoDB database integration.
+- Implementation of automated tests.
+
+**Technologies:** React, JavaScript, Node.js, MongoDB, Jest, Cypress.
+
+## Currently Learning
+
+- Deepening my knowledge of Software Engineering.
+- Exploring Systems Architecture.
+- Improving my Back-end and Full Stack development skills.
+
+
+## Technologies
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
@@ -25,8 +60,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=bootstrap" height="30" alt="bootstrap logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
   <img width="12" />
@@ -44,9 +77,8 @@
 
 ---
 
----
 
-## ⚒️ Minhas ferramentas
+## Tools
 ###
 
 <div align="left">
@@ -68,17 +100,13 @@
 ###
 ---
 
----
-## 📲 Onde me encontrar
+## Contact
 
 ###
   <a href="klo@cin.ufpe.br" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
   </a>
   <a href="https://www.linkedin.com/in/karina-lima-415600314/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-
-###
----
 
 ###
 ---
